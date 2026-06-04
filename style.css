@@ -498,7 +498,7 @@ img {
 .scroll-mouse {
     width: 24px;
     height: 40px;
-    border: 1px solid var(--color-lila-dark);
+    border: 2px solid var(--color-text-main);
     border-radius: 12px;
     position: relative;
 }
@@ -506,7 +506,7 @@ img {
 .scroll-wheel {
     width: 4px;
     height: 8px;
-    background-color: var(--color-lila-med);
+    background-color: var(--color-text-main);
     border-radius: 2px;
     position: absolute;
     top: 6px;
@@ -517,10 +517,10 @@ img {
 
 .scroll-text {
     font-size: 0.65rem;
-    font-weight: 500;
+    font-weight: 600;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--color-lila-dark);
+    color: var(--color-text-main);
 }
 
 @keyframes scrollScroll {
